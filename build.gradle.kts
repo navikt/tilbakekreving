@@ -1,6 +1,6 @@
 import org.gradle.api.tasks.testing.logging.TestExceptionFormat
 
-val kotlinVersion = "2.4.21"
+val kotlinVersion = "2.5.0"
 
 plugins {
     kotlin("jvm") version "2.4.21"
