@@ -6,7 +6,7 @@ plugins {
     kotlin("jvm") version "2.5.0"
     id("org.jetbrains.kotlin.plugin.serialization") version "2.5.0"
     id("io.ktor.plugin") version "3.6.2"
-    id("org.jlleitschuh.gradle.ktlint") version "14.2.0"
+    id("org.jlleitschuh.gradle.ktlint") version "15.0.1"
     id("com.github.ben-manes.versions") version "0.67.0"
     id("org.jetbrains.kotlinx.kover") version "0.9.11"
 }
